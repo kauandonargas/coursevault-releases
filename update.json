@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "product": "Acervo",
-  "version": "1.12.0",
-  "publishedAt": "2026-11-19T03:09:46Z",
-  "installerUrl": "https://github.com/kauandonargas/coursevault-releases/releases/download/v1.12.0/Acervo-Setup-1.12.0-x64.exe",
-  "sha256": "7447123ccf39b7542ef2a85f021ac266877b36b876940e92659ebca9c0870094",
+  "version": "1.13.0",
+  "publishedAt": "2026-12-06T22:10:19Z",
+  "installerUrl": "https://github.com/kauandonargas/coursevault-releases/releases/download/v1.13.0/Acervo-Setup-1.13.0-x64.exe",
+  "sha256": "070c637f6c2e4fedfed24cd7d8154f0ba54bffab27efad5ad560b02db0e474a3",
   "mandatory": false,
   "notes": [
-    "Trocar de aba com um vídeo tocando leva o vídeo para o miniplayer, e ele continua tocando.",
-    "Ao voltar para a aba do vídeo, ele volta para a tela cheia sem recomeçar.",
-    "Vídeo pausado e aba do vídeo fechada continuam como antes."
+    "Novo em Legendas: Traduzir para português, para legendas em inglês (geradas pelo Whisper ou ao lado do vídeo).",
+    "A tradução é feita no seu computador, sem enviar nada à internet, e fica salva para as próximas reproduções.",
+    "Dá para alternar entre a legenda original e a traduzida, e ligar a tradução automática para todos os vídeos."
   ]
 }
