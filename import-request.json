@@ -1,0 +1,17 @@
+{
+  "assetUrlBase64": "aHR0cHM6Ly9yZWxlYXNlLWFzc2V0cy5naXRodWJ1c2VyY29udGVudC5jb20vZ2l0aHViLXByb2R1Y3Rpb24tcmVsZWFzZS1hc3NldC8xNDE5OTkzMzQ5L2JjYjVhZjUxLWNhZDktNDE0OS04ODlhLTBmYzYxNTRkZGQwNT9zcD1yJnN2PTIwMTgtMTEtMDkmc3I9YiZzcHI9aHR0cHMmc2U9MjAyNi0xMi0wOVQyMyUzQTE0JTNBNTRaJnJzY2Q9YXR0YWNobWVudCUzQitmaWxlbmFtZSUzREFjZXJ2by1TZXR1cC0xLjE0LjAteDY0LmV4ZSZyc2N0PWFwcGxpY2F0aW9uJTJGb2N0ZXQtc3RyZWFtJnNrb2lkPTk2YzJkNDEwLTU3MTEtNDNhMS1hZWRkLWFiMTk0N2FhN2FiMCZza3RpZD0zOThhNjY1NC05OTdiLTQ3ZTktYjEyYi05NTE1Yjg5NmI0ZGUmc2t0PTIwMjYtMTItMDlUMjIlM0ExNCUzQTA4WiZza2U9MjAyNi0xMi0wOVQyMyUzQTE0JTNBNTRaJnNrcz1iJnNrdj0yMDE4LTExLTA5JnNpZz1MdUVtSHlVb1pHWGJkRTNRd0tyRmRsOGJpZEFzN3FSQXAlMkI3JTJGTlptNmtUVSUzRCZqd3Q9ZXlKMGVYQWlPaUpLVjFRaUxDSmhiR2NpT2lKSVV6STFOaUo5LmV5SnBjM01pT2lKbmFYUm9kV0l1WTI5dElpd2lZWFZrSWpvaWNtVnNaV0Z6WlMxaGMzTmxkSE11WjJsMGFIVmlkWE5sY21OdmJuUmxiblF1WTI5dElpd2lhMlY1SWpvaWEyVjVNU0lzSW1WNGNDSTZNVGM1TmpnMU9EQTBPU3dpYm1KbUlqb3hOemsyT0RVME5EUTVMQ0p3WVhSb0lqb2ljbVZzWldGelpXRnpjMlYwY0hKdlpIVmpkR2x2Ymk1aWJHOWlMbU52Y21VdWQybHVaRzkzY3k1dVpYUWlmUS5fS1ZTSGtRcmZkWG9rV2lhQnVCdEMxT3BLcDFaM0dDYTF2YThvNkc5cjBrJnJlc3BvbnNlLWNvbnRlbnQtZGlzcG9zaXRpb249YXR0YWNobWVudCUzQiUyMGZpbGVuYW1lJTNEQWNlcnZvLVNldHVwLTEuMTQuMC14NjQuZXhlJnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1hcHBsaWNhdGlvbiUyRm9jdGV0LXN0cmVhbQ==",
+  "manifest": {
+    "schemaVersion": 1,
+    "product": "Acervo",
+    "version": "1.14.0",
+    "publishedAt": "2026-12-09T22:13:26.201Z",
+    "installerUrl": "https://github.com/kauandonargas/coursevault-releases/releases/download/v1.14.0/Acervo-Setup-1.14.0-x64.exe",
+    "sha256": "6990e502b4d59be39eea03ee5c528f724687559297b0bb77b6b7498f97b99427",
+    "mandatory": false,
+    "notes": [
+      "Em Artistas e Cenas, o botão de ferramentas de estudo espelha a imagem, mostra em escala de cinza e posteriza em 2 a 10 valores.",
+      "Conta-gotas: clique na imagem para ver a cor original em HEX, RGB, HSB e o valor de 0 a 100%.",
+      "PDFs: busca no documento inteiro com Ctrl+F, com os trechos destacados na página, e sumário com os capítulos no painel lateral."
+    ]
+  }
+}
