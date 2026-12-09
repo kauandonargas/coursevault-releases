@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "product": "Acervo",
-  "version": "1.13.0",
-  "publishedAt": "2026-12-06T22:10:19Z",
-  "installerUrl": "https://github.com/kauandonargas/coursevault-releases/releases/download/v1.13.0/Acervo-Setup-1.13.0-x64.exe",
-  "sha256": "070c637f6c2e4fedfed24cd7d8154f0ba54bffab27efad5ad560b02db0e474a3",
+  "version": "1.14.0",
+  "publishedAt": "2026-12-09T22:14:36Z",
+  "installerUrl": "https://github.com/kauandonargas/coursevault-releases/releases/download/v1.14.0/Acervo-Setup-1.14.0-x64.exe",
+  "sha256": "6990e502b4d59be39eea03ee5c528f724687559297b0bb77b6b7498f97b99427",
   "mandatory": false,
   "notes": [
-    "Novo em Legendas: Traduzir para português, para legendas em inglês (geradas pelo Whisper ou ao lado do vídeo).",
-    "A tradução é feita no seu computador, sem enviar nada à internet, e fica salva para as próximas reproduções.",
-    "Dá para alternar entre a legenda original e a traduzida, e ligar a tradução automática para todos os vídeos."
+    "Em Artistas e Cenas, o botão de ferramentas de estudo espelha a imagem, mostra em escala de cinza e posteriza em 2 a 10 valores.",
+    "Conta-gotas: clique na imagem para ver a cor original em HEX, RGB, HSB e o valor de 0 a 100%.",
+    "PDFs: busca no documento inteiro com Ctrl+F, com os trechos destacados na página, e sumário com os capítulos no painel lateral."
   ]
 }
