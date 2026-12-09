@@ -1,14 +1,15 @@
 {
   "schemaVersion": 1,
   "product": "Acervo",
-  "version": "1.14.0",
-  "publishedAt": "2026-12-09T22:14:36Z",
-  "installerUrl": "https://github.com/kauandonargas/coursevault-releases/releases/download/v1.14.0/Acervo-Setup-1.14.0-x64.exe",
-  "sha256": "6990e502b4d59be39eea03ee5c528f724687559297b0bb77b6b7498f97b99427",
+  "version": "1.15.0",
+  "publishedAt": "2026-12-09T22:45:38Z",
+  "installerUrl": "https://github.com/kauandonargas/coursevault-releases/releases/download/v1.15.0/Acervo-Setup-1.15.0-x64.exe",
+  "sha256": "9e2c26f9801eb41647854b09a099af6ac0340455337534c2d8d23af680b690ce",
   "mandatory": false,
   "notes": [
-    "Em Artistas e Cenas, o botão de ferramentas de estudo espelha a imagem, mostra em escala de cinza e posteriza em 2 a 10 valores.",
-    "Conta-gotas: clique na imagem para ver a cor original em HEX, RGB, HSB e o valor de 0 a 100%.",
-    "PDFs: busca no documento inteiro com Ctrl+F, com os trechos destacados na página, e sumário com os capítulos no painel lateral."
+    "Nova seção Aparência nas Configurações: modo escuro, claro ou o mesmo do Windows.",
+    "Escolha a cor de destaque entre oito cores prontas ou qualquer outra no seletor.",
+    "Tom do fundo escuro: Grafite (o original), Preto para telas OLED ou Azulado.",
+    "Os atalhos da tela inicial agora ficam alinhados com a busca."
   ]
 }
