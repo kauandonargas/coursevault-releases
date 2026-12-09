@@ -1,0 +1,18 @@
+{
+  "assetUrlBase64": "aHR0cHM6Ly9yZWxlYXNlLWFzc2V0cy5naXRodWJ1c2VyY29udGVudC5jb20vZ2l0aHViLXByb2R1Y3Rpb24tcmVsZWFzZS1hc3NldC8xNDE5OTkzMzQ5L2U1YjEwODE2LWE4OWMtNGZhYS1iY2NmLTNlYWYxY2QyYWVlMz9zcD1yJnN2PTIwMTgtMTEtMDkmc3I9YiZzcHI9aHR0cHMmc2U9MjAyNi0xMi0wOVQyMyUzQTIwJTNBNDJaJnJzY2Q9YXR0YWNobWVudCUzQitmaWxlbmFtZSUzREFjZXJ2by1TZXR1cC0xLjE1LjAteDY0LmV4ZSZyc2N0PWFwcGxpY2F0aW9uJTJGb2N0ZXQtc3RyZWFtJnNrb2lkPTk2YzJkNDEwLTU3MTEtNDNhMS1hZWRkLWFiMTk0N2FhN2FiMCZza3RpZD0zOThhNjY1NC05OTdiLTQ3ZTktYjEyYi05NTE1Yjg5NmI0ZGUmc2t0PTIwMjYtMTItMDlUMjIlM0ExOSUzQTQ0WiZza2U9MjAyNi0xMi0wOVQyMyUzQTIwJTNBNDJaJnNrcz1iJnNrdj0yMDE4LTExLTA5JnNpZz1XSVNUNGdHQ09zNWZSa0dLU0NDVWIlMkJaenJDQ1hRME8lMkI4bEtDTGpQaEpscyUzRCZqd3Q9ZXlKMGVYQWlPaUpLVjFRaUxDSmhiR2NpT2lKSVV6STFOaUo5LmV5SnBjM01pT2lKbmFYUm9kV0l1WTI5dElpd2lZWFZrSWpvaWNtVnNaV0Z6WlMxaGMzTmxkSE11WjJsMGFIVmlkWE5sY21OdmJuUmxiblF1WTI5dElpd2lhMlY1SWpvaWEyVjVNU0lzSW1WNGNDSTZNVGM1TmpnMU9Ua3hNU3dpYm1KbUlqb3hOemsyT0RVMk16RXhMQ0p3WVhSb0lqb2ljbVZzWldGelpXRnpjMlYwY0hKdlpIVmpkR2x2Ymk1aWJHOWlMbU52Y21VdWQybHVaRzkzY3k1dVpYUWlmUS5oaVo2VnNqQWpzd3pkb2k4OWFLb3VOWW8wVTA1YVBESmRXdU0tX3Z4azlVJnJlc3BvbnNlLWNvbnRlbnQtZGlzcG9zaXRpb249YXR0YWNobWVudCUzQiUyMGZpbGVuYW1lJTNEQWNlcnZvLVNldHVwLTEuMTUuMC14NjQuZXhlJnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1hcHBsaWNhdGlvbiUyRm9jdGV0LXN0cmVhbQ==",
+  "manifest": {
+    "schemaVersion": 1,
+    "product": "Acervo",
+    "version": "1.15.0",
+    "publishedAt": "2026-12-09T22:44:11.556Z",
+    "installerUrl": "https://github.com/kauandonargas/coursevault-releases/releases/download/v1.15.0/Acervo-Setup-1.15.0-x64.exe",
+    "sha256": "9e2c26f9801eb41647854b09a099af6ac0340455337534c2d8d23af680b690ce",
+    "mandatory": false,
+    "notes": [
+      "Nova seção Aparência nas Configurações: modo escuro, claro ou o mesmo do Windows.",
+      "Escolha a cor de destaque entre oito cores prontas ou qualquer outra no seletor.",
+      "Tom do fundo escuro: Grafite (o original), Preto para telas OLED ou Azulado.",
+      "Os atalhos da tela inicial agora ficam alinhados com a busca."
+    ]
+  }
+}
