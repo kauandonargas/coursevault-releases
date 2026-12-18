@@ -1,21 +1,16 @@
 {
   "schemaVersion": 1,
   "product": "Acervo",
-  "version": "1.16.0",
-  "publishedAt": "2026-12-18T15:30:15Z",
-  "installerUrl": "https://github.com/kauandonargas/coursevault-releases/releases/download/v1.16.0/Acervo-Setup-1.16.0-x64.exe",
-  "sha256": "7aa1f87080dd06378ce35c44181bc2890609e2a629be0adb859e86f585bc1b4a",
+  "version": "1.17.0",
+  "publishedAt": "2026-12-18T16:46:37Z",
+  "installerUrl": "https://github.com/kauandonargas/coursevault-releases/releases/download/v1.17.0/Acervo-Setup-1.17.0-x64.exe",
+  "sha256": "2fc423f6222341f2aeabd6305226ff2e608db16c344f22980f7afd2125d56046",
   "mandatory": false,
   "notes": [
-    "Vídeos: as recomendações aparecem logo no topo e mudam a cada visita; o que aparece e você não abre vai cedendo lugar.",
-    "Vídeos: Continue assistindo desce para depois do primeiro bloco, e o botão Sortear abre um vídeo na hora.",
-    "Cursos: filtros (em andamento, não iniciados, concluídos), ordenação e grupos por categoria.",
-    "Cursos ainda compactados (.rar/.zip/.7z) aparecem com o botão Extrair, que usa o 7-Zip ou o WinRAR.",
-    "Material de apoio (PSDs, PDFs, imagens) aparece na página de cada curso.",
-    "Nomes limpos: sem sublinhados, z-lib ou códigos nos nomes mostrados; lives com data viram \"Live de dd/mm/aaaa\".",
-    "HD externo desconectado: a biblioteca continua aparecendo, com um aviso, e o progresso fica guardado.",
-    "Configurações novas: tela ao abrir, velocidade padrão, próxima aula automática, % para concluir, fileiras e coleções do feed.",
-    "Backup do progresso: diário automático numa pasta, exportar e importar.",
-    "Procurar PDFs duplicados, e categorias de Cursos e de PDFs separadas no menu."
+    "Mover ou renomear cursos, PDFs e vídeos pelo Explorador não perde mais o progresso: o Acervo reconhece o arquivo pelo conteúdo.",
+    "Vale também para cursos inteiros: renomear ou mover a pasta de um curso mantém o progresso, a capa e o nome editado.",
+    "O progresso agora fica num banco SQLite, que grava só o que muda e não corrompe se o computador desligar no meio.",
+    "O arquivo JSON continua existindo como cópia legível, usada pelo backup e pelo exportar.",
+    "Por dentro: a interface foi separada em arquivos por tela, o que deixa as próximas versões mais rápidas de fazer e mais seguras."
   ]
 }
