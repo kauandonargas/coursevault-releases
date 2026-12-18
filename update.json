@@ -1,16 +1,15 @@
 {
   "schemaVersion": 1,
   "product": "Acervo",
-  "version": "1.18.0",
-  "publishedAt": "2026-12-18T17:12:33Z",
-  "installerUrl": "https://github.com/kauandonargas/coursevault-releases/releases/download/v1.18.0/Acervo-Setup-1.18.0-x64.exe",
-  "sha256": "d2d619216dd53a1f00b9ca526a119743b623f236865ab7ad5de9017fd919aa34",
+  "version": "1.18.2",
+  "publishedAt": "2026-12-18T20:34:57Z",
+  "installerUrl": "https://github.com/kauandonargas/coursevault-releases/releases/download/v1.18.2/Acervo-Setup-1.18.2-x64.exe",
+  "sha256": "b572dc028ac395a0365d9bc07ebd01aaf16e26c86c26a8e75216f50f33a916c3",
   "mandatory": false,
   "notes": [
-    "Feedbacks, monitorias, mentorias, demos e recados aparecem dentro da aula a que pertencem, como complementos, e não mais como aulas soltas.",
-    "O progresso do curso e o \"Continuar curso\" contam só as aulas; os complementos continuam com o próprio progresso.",
-    "O material de apoio (PDFs, PSDs, pincéis, referências) aparece na seção da pasta em que está; no fim da página fica só o que é do curso todo.",
-    "No player, a lista mostra os complementos recuados, com o tipo (Feedback, Monitoria, Demo…).",
-    "A aula vem antes das demos e partes dela (\"Aula 09\" antes de \"Aula 09 - Demo 1\")."
+    "O material de apoio de cada aula fica recolhido numa linha \"Material de apoio (N)\"; abre só quando você clicar.",
+    "Uma pasta com várias imagens (como as 800 referências) vira um cartão só, que abre a pasta; PDF, PSD e pincéis continuam aparecendo um por um.",
+    "Com o material aberto, aparecem poucos itens; o resto fica em \"Mostrar todos\".",
+    "O tipo do complemento (Feedback, Monitoria, Mentoria, Demo…) aparece inteiro, sem cortar."
   ]
 }
