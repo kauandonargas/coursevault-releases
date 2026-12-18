@@ -1,0 +1,19 @@
+{
+  "assetUrlBase64": "aHR0cHM6Ly9yZWxlYXNlLWFzc2V0cy5naXRodWJ1c2VyY29udGVudC5jb20vZ2l0aHViLXByb2R1Y3Rpb24tcmVsZWFzZS1hc3NldC8xNDE5OTkzMzQ5LzM0ZTliZmJmLWU1ZjItNDY5YS1iOTRlLWE0ZWEyZjc4NjIyZT9zcD1yJnN2PTIwMTgtMTEtMDkmc3I9YiZzcHI9aHR0cHMmc2U9MjAyNi0xMi0xOFQxNyUzQTUxJTNBMDBaJnJzY2Q9YXR0YWNobWVudCUzQitmaWxlbmFtZSUzREFjZXJ2by1TZXR1cC0xLjE4LjAteDY0LmV4ZSZyc2N0PWFwcGxpY2F0aW9uJTJGb2N0ZXQtc3RyZWFtJnNrb2lkPTk2YzJkNDEwLTU3MTEtNDNhMS1hZWRkLWFiMTk0N2FhN2FiMCZza3RpZD0zOThhNjY1NC05OTdiLTQ3ZTktYjEyYi05NTE1Yjg5NmI0ZGUmc2t0PTIwMjYtMTItMThUMTYlM0E1MCUzQTQ0WiZza2U9MjAyNi0xMi0xOFQxNyUzQTUxJTNBMDBaJnNrcz1iJnNrdj0yMDE4LTExLTA5JnNpZz0xYTloVk5uY0p6YSUyQlJlZGFkeXoxdW5zeTNheWQ2OThldUswa2tqY2lpbmslM0Qmand0PWV5SjBlWEFpT2lKS1YxUWlMQ0poYkdjaU9pSklVekkxTmlKOS5leUpwYzNNaU9pSm5hWFJvZFdJdVkyOXRJaXdpWVhWa0lqb2ljbVZzWldGelpTMWhjM05sZEhNdVoybDBhSFZpZFhObGNtTnZiblJsYm5RdVkyOXRJaXdpYTJWNUlqb2lhMlY1TVNJc0ltVjRjQ0k2TVRjNU56WXhOelE0TlN3aWJtSm1Jam94TnprM05qRXpPRGcxTENKd1lYUm9Jam9pY21Wc1pXRnpaV0Z6YzJWMGNISnZaSFZqZEdsdmJpNWliRzlpTG1OdmNtVXVkMmx1Wkc5M2N5NXVaWFFpZlEuemd3VEZzOHJSMlBFYTFUUkllNXBGN0hDM1BwUTB3OUdwTVVMMnVRZXB4USZyZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWF0dGFjaG1lbnQlM0IlMjBmaWxlbmFtZSUzREFjZXJ2by1TZXR1cC0xLjE4LjAteDY0LmV4ZSZyZXNwb25zZS1jb250ZW50LXR5cGU9YXBwbGljYXRpb24lMkZvY3RldC1zdHJlYW0=",
+  "manifest": {
+    "schemaVersion": 1,
+    "product": "Acervo",
+    "version": "1.18.0",
+    "publishedAt": "2026-12-18T17:10:00.757Z",
+    "installerUrl": "https://github.com/kauandonargas/coursevault-releases/releases/download/v1.18.0/Acervo-Setup-1.18.0-x64.exe",
+    "sha256": "d2d619216dd53a1f00b9ca526a119743b623f236865ab7ad5de9017fd919aa34",
+    "mandatory": false,
+    "notes": [
+      "Feedbacks, monitorias, mentorias, demos e recados aparecem dentro da aula a que pertencem, como complementos, e não mais como aulas soltas.",
+      "O progresso do curso e o \"Continuar curso\" contam só as aulas; os complementos continuam com o próprio progresso.",
+      "O material de apoio (PDFs, PSDs, pincéis, referências) aparece na seção da pasta em que está; no fim da página fica só o que é do curso todo.",
+      "No player, a lista mostra os complementos recuados, com o tipo (Feedback, Monitoria, Demo…).",
+      "A aula vem antes das demos e partes dela (\"Aula 09\" antes de \"Aula 09 - Demo 1\")."
+    ]
+  }
+}
