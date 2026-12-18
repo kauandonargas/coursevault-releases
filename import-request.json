@@ -1,0 +1,19 @@
+{
+  "assetUrlBase64": "aHR0cHM6Ly9yZWxlYXNlLWFzc2V0cy5naXRodWJ1c2VyY29udGVudC5jb20vZ2l0aHViLXByb2R1Y3Rpb24tcmVsZWFzZS1hc3NldC8xNDE5OTkzMzQ5L2MyZGU3NDQyLTBjMDgtNGQzNi05NmFmLTRlMzVjOTdhOWZhOT9zcD1yJnN2PTIwMTgtMTEtMDkmc3I9YiZzcHI9aHR0cHMmc2U9MjAyNi0xMi0xOFQxNyUzQTIxJTNBMDFaJnJzY2Q9YXR0YWNobWVudCUzQitmaWxlbmFtZSUzREFjZXJ2by1TZXR1cC0xLjE3LjAteDY0LmV4ZSZyc2N0PWFwcGxpY2F0aW9uJTJGb2N0ZXQtc3RyZWFtJnNrb2lkPTk2YzJkNDEwLTU3MTEtNDNhMS1hZWRkLWFiMTk0N2FhN2FiMCZza3RpZD0zOThhNjY1NC05OTdiLTQ3ZTktYjEyYi05NTE1Yjg5NmI0ZGUmc2t0PTIwMjYtMTItMThUMTYlM0EyMCUzQTAyWiZza2U9MjAyNi0xMi0xOFQxNyUzQTIxJTNBMDFaJnNrcz1iJnNrdj0yMDE4LTExLTA5JnNpZz01SUVVU2t0RlJUT2gxaGdmRzJjTEVtNVUwYkhiQ0NhcUdLRTFvMiUyRnM2UUUlM0Qmand0PWV5SjBlWEFpT2lKS1YxUWlMQ0poYkdjaU9pSklVekkxTmlKOS5leUpwYzNNaU9pSm5hWFJvZFdJdVkyOXRJaXdpWVhWa0lqb2ljbVZzWldGelpTMWhjM05sZEhNdVoybDBhSFZpZFhObGNtTnZiblJsYm5RdVkyOXRJaXdpYTJWNUlqb2lhMlY1TVNJc0ltVjRjQ0k2TVRjNU56WXhOVGswTnl3aWJtSm1Jam94TnprM05qRXlNelEzTENKd1lYUm9Jam9pY21Wc1pXRnpaV0Z6YzJWMGNISnZaSFZqZEdsdmJpNWliRzlpTG1OdmNtVXVkMmx1Wkc5M2N5NXVaWFFpZlEucDhsT2JDTm5HUlVkQ211S2VTbEFKUV80T3hCYmpIckJhRzNndkFFdEFNMCZyZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWF0dGFjaG1lbnQlM0IlMjBmaWxlbmFtZSUzREFjZXJ2by1TZXR1cC0xLjE3LjAteDY0LmV4ZSZyZXNwb25zZS1jb250ZW50LXR5cGU9YXBwbGljYXRpb24lMkZvY3RldC1zdHJlYW0=",
+  "manifest": {
+    "schemaVersion": 1,
+    "product": "Acervo",
+    "version": "1.17.0",
+    "publishedAt": "2026-12-18T15:56:18.770Z",
+    "installerUrl": "https://github.com/kauandonargas/coursevault-releases/releases/download/v1.17.0/Acervo-Setup-1.17.0-x64.exe",
+    "sha256": "2fc423f6222341f2aeabd6305226ff2e608db16c344f22980f7afd2125d56046",
+    "mandatory": false,
+    "notes": [
+      "Mover ou renomear cursos, PDFs e vídeos pelo Explorador não perde mais o progresso: o Acervo reconhece o arquivo pelo conteúdo.",
+      "Vale também para cursos inteiros: renomear ou mover a pasta de um curso mantém o progresso, a capa e o nome editado.",
+      "O progresso agora fica num banco SQLite, que grava só o que muda e não corrompe se o computador desligar no meio.",
+      "O arquivo JSON continua existindo como cópia legível, usada pelo backup e pelo exportar.",
+      "Por dentro: a interface foi separada em arquivos por tela, o que deixa as próximas versões mais rápidas de fazer e mais seguras."
+    ]
+  }
+}
