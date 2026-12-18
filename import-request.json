@@ -1,0 +1,18 @@
+{
+  "assetUrlBase64": "aHR0cHM6Ly9yZWxlYXNlLWFzc2V0cy5naXRodWJ1c2VyY29udGVudC5jb20vZ2l0aHViLXByb2R1Y3Rpb24tcmVsZWFzZS1hc3NldC8xNDE5OTkzMzQ5LzAwZmZhOWQ0LTQ3ZDYtNDA5OS05MTczLTJmZjk0OTYxMjc4NT9zcD1yJnN2PTIwMTgtMTEtMDkmc3I9YiZzcHI9aHR0cHMmc2U9MjAyNi0xMi0xOFQyMSUzQTExJTNBMzRaJnJzY2Q9YXR0YWNobWVudCUzQitmaWxlbmFtZSUzREFjZXJ2by1TZXR1cC0xLjE4LjIteDY0LmV4ZSZyc2N0PWFwcGxpY2F0aW9uJTJGb2N0ZXQtc3RyZWFtJnNrb2lkPTk2YzJkNDEwLTU3MTEtNDNhMS1hZWRkLWFiMTk0N2FhN2FiMCZza3RpZD0zOThhNjY1NC05OTdiLTQ3ZTktYjEyYi05NTE1Yjg5NmI0ZGUmc2t0PTIwMjYtMTItMThUMjAlM0ExMCUzQTQ2WiZza2U9MjAyNi0xMi0xOFQyMSUzQTExJTNBMzRaJnNrcz1iJnNrdj0yMDE4LTExLTA5JnNpZz0zVDV1VngzODJJU05RU09nejRaZXVtcE5qTlBWTU5ZMm9MVUxsMjFjT2wwJTNEJmp3dD1leUowZVhBaU9pSktWMVFpTENKaGJHY2lPaUpJVXpJMU5pSjkuZXlKcGMzTWlPaUpuYVhSb2RXSXVZMjl0SWl3aVlYVmtJam9pY21Wc1pXRnpaUzFoYzNObGRITXVaMmwwYUhWaWRYTmxjbU52Ym5SbGJuUXVZMjl0SWl3aWEyVjVJam9pYTJWNU1TSXNJbVY0Y0NJNk1UYzVOell5T1RZMU1Td2libUptSWpveE56azNOakkyTURVeExDSndZWFJvSWpvaWNtVnNaV0Z6WldGemMyVjBjSEp2WkhWamRHbHZiaTVpYkc5aUxtTnZjbVV1ZDJsdVpHOTNjeTV1WlhRaWZRLjBMbWZvZEd3ajgxVTlTWWdIdnJEcE9iUFRoUXBtcUM1NUFKMS1KTU8tdkUmcmVzcG9uc2UtY29udGVudC1kaXNwb3NpdGlvbj1hdHRhY2htZW50JTNCJTIwZmlsZW5hbWUlM0RBY2Vydm8tU2V0dXAtMS4xOC4yLXg2NC5leGUmcmVzcG9uc2UtY29udGVudC10eXBlPWFwcGxpY2F0aW9uJTJGb2N0ZXQtc3RyZWFt",
+  "manifest": {
+    "schemaVersion": 1,
+    "product": "Acervo",
+    "version": "1.18.2",
+    "publishedAt": "2026-12-18T20:33:31.668Z",
+    "installerUrl": "https://github.com/kauandonargas/coursevault-releases/releases/download/v1.18.2/Acervo-Setup-1.18.2-x64.exe",
+    "sha256": "b572dc028ac395a0365d9bc07ebd01aaf16e26c86c26a8e75216f50f33a916c3",
+    "mandatory": false,
+    "notes": [
+      "O material de apoio de cada aula fica recolhido numa linha \"Material de apoio (N)\"; abre só quando você clicar.",
+      "Uma pasta com várias imagens (como as 800 referências) vira um cartão só, que abre a pasta; PDF, PSD e pincéis continuam aparecendo um por um.",
+      "Com o material aberto, aparecem poucos itens; o resto fica em \"Mostrar todos\".",
+      "O tipo do complemento (Feedback, Monitoria, Mentoria, Demo…) aparece inteiro, sem cortar."
+    ]
+  }
+}
