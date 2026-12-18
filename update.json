@@ -1,15 +1,21 @@
 {
   "schemaVersion": 1,
   "product": "Acervo",
-  "version": "1.15.0",
-  "publishedAt": "2026-12-09T22:45:38Z",
-  "installerUrl": "https://github.com/kauandonargas/coursevault-releases/releases/download/v1.15.0/Acervo-Setup-1.15.0-x64.exe",
-  "sha256": "9e2c26f9801eb41647854b09a099af6ac0340455337534c2d8d23af680b690ce",
+  "version": "1.16.0",
+  "publishedAt": "2026-12-18T15:30:15Z",
+  "installerUrl": "https://github.com/kauandonargas/coursevault-releases/releases/download/v1.16.0/Acervo-Setup-1.16.0-x64.exe",
+  "sha256": "7aa1f87080dd06378ce35c44181bc2890609e2a629be0adb859e86f585bc1b4a",
   "mandatory": false,
   "notes": [
-    "Nova seção Aparência nas Configurações: modo escuro, claro ou o mesmo do Windows.",
-    "Escolha a cor de destaque entre oito cores prontas ou qualquer outra no seletor.",
-    "Tom do fundo escuro: Grafite (o original), Preto para telas OLED ou Azulado.",
-    "Os atalhos da tela inicial agora ficam alinhados com a busca."
+    "Vídeos: as recomendações aparecem logo no topo e mudam a cada visita; o que aparece e você não abre vai cedendo lugar.",
+    "Vídeos: Continue assistindo desce para depois do primeiro bloco, e o botão Sortear abre um vídeo na hora.",
+    "Cursos: filtros (em andamento, não iniciados, concluídos), ordenação e grupos por categoria.",
+    "Cursos ainda compactados (.rar/.zip/.7z) aparecem com o botão Extrair, que usa o 7-Zip ou o WinRAR.",
+    "Material de apoio (PSDs, PDFs, imagens) aparece na página de cada curso.",
+    "Nomes limpos: sem sublinhados, z-lib ou códigos nos nomes mostrados; lives com data viram \"Live de dd/mm/aaaa\".",
+    "HD externo desconectado: a biblioteca continua aparecendo, com um aviso, e o progresso fica guardado.",
+    "Configurações novas: tela ao abrir, velocidade padrão, próxima aula automática, % para concluir, fileiras e coleções do feed.",
+    "Backup do progresso: diário automático numa pasta, exportar e importar.",
+    "Procurar PDFs duplicados, e categorias de Cursos e de PDFs separadas no menu."
   ]
 }
